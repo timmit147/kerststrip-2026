@@ -4,290 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17251f">
-  <title>Het kerstverhaal — Kerstvideo 2026</title>
+  <title>Werkdocument — Kerstvideo 2026</title>
   <style>
-    :root {
-      --ink: #26332d;
-      --muted: #788078;
-      --paper: #fffefa;
-      --green: #294638;
-      --red: #9c5147;
-      --gold: #b69a62;
-      --line: #e8e4da;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 38px 18px 70px;
-      background: #e9e9e5;
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.75;
-    }
-    .toolbar {
-      width: min(820px, 100%);
-      margin: 0 auto 18px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      color: #48534b;
-      font: 13px/1.4 Arial, sans-serif;
-    }
-    .toolbar button {
-      border: 0;
-      border-radius: 4px;
-      padding: 11px 16px;
-      background: var(--green);
-      color: white;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .page {
-      position: relative;
-      width: min(820px, 100%);
-      min-height: 1120px;
-      margin: 0 auto 28px;
-      padding: 88px 90px 78px;
-      background: var(--paper);
-      box-shadow: 0 5px 25px #20282018;
-      overflow: hidden;
-    }
-    .cover {
-      min-height: 1120px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 20%, #edf1e9 0, transparent 48%),
-        var(--paper);
-    }
-    .eyebrow {
-      color: var(--red);
-      font: 700 11px/1.4 Arial, sans-serif;
-      letter-spacing: .24em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin: 24px 0 12px;
-      color: var(--green);
-      font-size: clamp(42px, 7vw, 66px);
-      font-weight: 400;
-      line-height: 1.08;
-    }
-    .subtitle {
-      margin: 0;
-      color: #68746a;
-      font-size: 19px;
-      font-style: italic;
-    }
-    .ornament {
-      margin: 38px auto;
-      color: var(--gold);
-      font-size: 26px;
-      letter-spacing: .45em;
-    }
-    .cover-note {
-      margin-top: 85px;
-      color: var(--muted);
-      font: 11px Arial, sans-serif;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-    .chapter-label {
-      margin-bottom: 12px;
-      color: var(--red);
-      font: 700 11px Arial, sans-serif;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-    }
-    h2 {
-      margin: 0 0 30px;
-      color: var(--green);
-      font-size: 38px;
-      font-weight: 400;
-      line-height: 1.15;
-    }
-    h3 {
-      margin: 32px 0 8px;
-      color: var(--green);
-      font-size: 21px;
-      font-weight: 400;
-    }
-    p { margin: 0 0 18px; font-size: 17px; }
-    .intro {
-      color: #68746a;
-      font-size: 19px;
-      font-style: italic;
-    }
-    .placeholder {
-      margin: 28px 0;
-      padding: 18px 22px;
-      border-left: 2px solid var(--gold);
-      background: #f5f4ee;
-      color: #69736b;
-      font-size: 15px;
-      font-style: italic;
-    }
-    .contents { list-style: none; padding: 0; margin: 30px 0; }
-    .contents li {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 13px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 17px;
-    }
-    .contents span:last-child { color: var(--muted); font-style: italic; }
-    .page-number {
-      position: absolute;
-      right: 90px;
-      bottom: 42px;
-      color: #92978f;
-      font: 11px Arial, sans-serif;
-    }
-    .running-head {
-      position: absolute;
-      top: 38px;
-      left: 90px;
-      right: 90px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line);
-      color: #92978f;
-      font: 10px Arial, sans-serif;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-    }
-    .end-mark {
-      margin-top: 55px;
-      text-align: center;
-      color: var(--gold);
-      letter-spacing: .5em;
-    }
-    @media (max-width: 650px) {
-      body { padding: 12px 0 35px; }
-      .toolbar { padding: 0 14px; }
-      .page { min-height: 900px; padding: 72px 28px 70px; margin-bottom: 14px; }
-      .cover { min-height: 900px; }
-      .running-head { top: 28px; left: 28px; right: 28px; }
-      .page-number { right: 28px; bottom: 28px; }
-      h2 { font-size: 32px; }
-      p { font-size: 16px; }
-    }
-    @page { size: A4; margin: 0; }
-    @media print {
-      body { padding: 0; background: white; }
-      .toolbar { display: none; }
-      .page {
-        width: 210mm;
-        min-height: 297mm;
-        height: 297mm;
-        margin: 0;
-        padding: 23mm 24mm 22mm;
-        box-shadow: none;
-        break-after: page;
-        page-break-after: always;
-      }
-      .cover { padding: 23mm 24mm 22mm; }
-      .running-head { top: 12mm; left: 24mm; right: 24mm; }
-      .page-number { right: 24mm; bottom: 12mm; }
-    }
+    :root { --ink:#26332d; --muted:#788078; --paper:#fffefa; --green:#294638; --red:#9c5147; --gold:#b69a62; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:38px 18px 70px; background:#e9e9e5; color:var(--ink); font-family:Georgia,"Times New Roman",serif; line-height:1.75; }
+    .toolbar { width:min(820px,100%); margin:0 auto 18px; display:flex; justify-content:space-between; align-items:center; gap:12px; color:#48534b; font:13px/1.4 Arial,sans-serif; }
+    .toolbar button { border:0; border-radius:4px; padding:11px 16px; background:var(--green); color:white; font-weight:600; cursor:pointer; }
+    .page { position:relative; width:min(820px,100%); min-height:1120px; margin:0 auto; padding:88px 90px 78px; background:var(--paper); box-shadow:0 5px 25px #20282018; overflow:hidden; }
+    .cover { min-height:1120px; display:flex; flex-direction:column; justify-content:center; text-align:center; background:radial-gradient(ellipse at 50% 20%,#edf1e9 0,transparent 48%),var(--paper); }
+    .eyebrow { color:var(--red); font:700 11px/1.4 Arial,sans-serif; letter-spacing:.24em; text-transform:uppercase; }
+    h1 { margin:24px 0 12px; color:var(--green); font-size:clamp(42px,7vw,66px); font-weight:400; line-height:1.08; }
+    .subtitle { margin:0; color:#68746a; font-size:19px; font-style:italic; }
+    .ornament { margin:38px auto; color:var(--gold); font-size:26px; letter-spacing:.45em; }
+    .cover-note { margin-top:85px; color:var(--muted); font:11px Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; }
+    @media(max-width:650px) { body{padding:12px 0 35px;} .toolbar{padding:0 14px;} .page{min-height:900px;padding:72px 28px 70px;} .cover{min-height:900px;} }
+    @page { size:A4; margin:0; }
+    @media print { body{padding:0;background:white;} .toolbar{display:none;} .page{width:210mm;min-height:297mm;height:297mm;margin:0;padding:23mm 24mm 22mm;box-shadow:none;} .cover{padding:23mm 24mm 22mm;} }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <span>Kerstvideo 2026 · Verhaalconcept</span>
+    <span>Werkdocument · Kerstvideo 2026</span>
     <button onclick="window.print()">Printen / opslaan als PDF</button>
   </div>
-
   <main>
     <section class="page cover">
       <div class="eyebrow">Een kerstverhaal · 2026</div>
-      <h1>Het kerstverhaal</h1>
+      <h1>Werkdocument</h1>
       <p class="subtitle">Een reis naar huis, precies op tijd voor kerst</p>
       <div class="ornament">✳ ❄ ✳</div>
-      <p class="cover-note">Een verhaal in verschillende delen</p>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Inhoud</div>
-      <div class="chapter-label">Overzicht</div>
-      <h2>Het verhaal</h2>
-      <p class="intro">Een filmisch kerstverhaal dat we stap voor stap gaan opbouwen.</p>
-      <ul class="contents">
-        <li><span>Deel 1 — De reis begint</span><span>Nog in te vullen</span></li>
-        <li><span>Deel 2 — Onderweg</span><span>Nog in te vullen</span></li>
-        <li><span>Deel 3 — Aankomst in Nederland</span><span>Nog in te vullen</span></li>
-        <li><span>Deel 4 — De eerste sneeuw</span><span>Nog in te vullen</span></li>
-        <li><span>Deel 5 — Kerstmis</span><span>Nog in te vullen</span></li>
-      </ul>
-      <div class="placeholder">Deze inhoudsopgave passen we aan zodra de scènes en hoofdstukken definitief zijn.</div>
-      <div class="page-number">01</div>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Deel 1</div>
-      <div class="chapter-label">Deel 1</div>
-      <h2>De reis begint</h2>
-      <p class="intro">Een onverwachte reis staat op het punt te beginnen.</p>
-      <div class="placeholder">Hier schrijven we de eerste scène: waar is het hoofdpersonage, wat gebeurt er en waarom vertrekt hij naar Nederland?</div>
-      <h3>Scène 1 — Het vertrek</h3>
-      <p>[Verhaaltekst komt hier.]</p>
-      <h3>Beeld en geluid</h3>
-      <p>[Beschrijf hier wat we zien, de camerabeweging, muziek en eventuele dialogen.]</p>
-      <div class="page-number">02</div>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Deel 2</div>
-      <div class="chapter-label">Deel 2</div>
-      <h2>Onderweg</h2>
-      <p class="intro">Hoog boven de wolken komt de bestemming steeds dichterbij.</p>
-      <div class="placeholder">Hier bouwen we de scènes in het vliegtuig op. Wat ziet of denkt het personage? Gebeurt er iets onverwachts?</div>
-      <h3>Scène 2 — In de lucht</h3>
-      <p>[Verhaaltekst komt hier.]</p>
-      <h3>Beeld en geluid</h3>
-      <p>[Beschrijf hier beeld, muziek, geluiden en dialogen.]</p>
-      <div class="page-number">03</div>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Deel 3</div>
-      <div class="chapter-label">Deel 3</div>
-      <h2>Aankomst in Nederland</h2>
-      <p class="intro">Na de vlucht is het eindelijk tijd om voet op Nederlandse bodem te zetten.</p>
-      <div class="placeholder">Hier schrijven we de aankomstscène: de luchthaven, de eerste indrukken en het moment waarop het avontuur een nieuwe wending neemt.</div>
-      <h3>Scène 3 — Geland</h3>
-      <p>[Verhaaltekst komt hier.]</p>
-      <h3>Beeld en geluid</h3>
-      <p>[Beschrijf hier beeld, muziek, geluiden en dialogen.]</p>
-      <div class="page-number">04</div>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Deel 4</div>
-      <div class="chapter-label">Deel 4</div>
-      <h2>De eerste sneeuw</h2>
-      <p class="intro">Buiten wacht een wereld die er heel anders uitziet dan verwacht.</p>
-      <div class="placeholder">Hier komt het moment waarop het begint te sneeuwen. We werken toe naar een mooi, verrassend en filmisch beeld.</div>
-      <h3>Scène 4 — Sneeuw</h3>
-      <p>[Verhaaltekst komt hier.]</p>
-      <h3>Beeld en geluid</h3>
-      <p>[Beschrijf hier beeld, muziek, geluiden en dialogen.]</p>
-      <div class="page-number">05</div>
-    </section>
-
-    <section class="page">
-      <div class="running-head">Het kerstverhaal · Deel 5</div>
-      <div class="chapter-label">Deel 5</div>
-      <h2>Kerstmis</h2>
-      <p class="intro">De reis komt samen in een warm kerstslot.</p>
-      <div class="placeholder">Hier bedenken we de ontknoping en het laatste beeld van de film.</div>
-      <h3>Scène 5 — Het kerstslot</h3>
-      <p>[Verhaaltekst komt hier.]</p>
-      <div class="end-mark">✳ ❄ ✳</div>
-      <div class="page-number">06</div>
+      <p class="cover-note">Kerstvideo 2026</p>
     </section>
   </main>
 </body>
