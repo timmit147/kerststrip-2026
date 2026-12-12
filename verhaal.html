@@ -1,10 +1,62 @@
 <!doctype html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Operatie Kerstchaos — De strip</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#b9d8e6;color:#171717;font-family:"Trebuchet MS",Arial,sans-serif}.bar{position:sticky;top:0;z-index:10;background:#172b36;color:white;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:13px}.bar a,.bar button{background:#ffdf36;color:#171717;border:2px solid #171717;padding:7px 12px;text-decoration:none;font-weight:900;cursor:pointer}.comic{width:min(900px,100%);margin:24px auto 60px}.sheet{background:#fffdf4;border:8px solid #171717;box-shadow:8px 8px 0 #172b36;margin:0 0 34px;padding:24px 26px 35px;min-height:1050px;position:relative;break-after:page}.sheet:after{content:attr(data-no);position:absolute;right:15px;bottom:10px;font-weight:1000;font-size:14px}.mast{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:5px solid #171717;padding-bottom:10px;margin-bottom:16px}.mast small{font-weight:1000;letter-spacing:2px;color:#d52e2e}.mast h2{margin:0;font:1000 clamp(27px,5vw,43px)/.95 Impact,"Arial Black",sans-serif;text-transform:uppercase;letter-spacing:-1px}.mast .chapter{background:#ffdf36;border:3px solid #171717;padding:5px 9px;font-weight:1000;transform:rotate(3deg)}.cover{min-height:1050px;background:#4bb7e5;overflow:hidden;text-align:center;padding:35px 30px;background-image:radial-gradient(#fff 1.5px,transparent 2px);background-size:18px 18px}.cover h1{font:1000 clamp(52px,10vw,100px)/.85 Impact,"Arial Black",sans-serif;color:#e72d2d;-webkit-text-stroke:2px #171717;text-shadow:5px 6px #ffdf36,9px 10px #171717;margin:22px 0;transform:rotate(-3deg)}.cover .strap{display:inline-block;background:white;border:4px solid #171717;border-radius:50%;padding:12px 20px;font-weight:1000;font-size:clamp(16px,3vw,23px);box-shadow:5px 5px #171717}.coverart{width:100%;max-width:680px;margin:18px auto 8px;background:#e8f7ff;border:6px solid #171717;box-shadow:8px 8px #171717}.cover .burst{font:1000 18px Impact,sans-serif;background:#ffdf36;border:4px solid #171717;padding:9px 15px;display:inline-block;transform:rotate(2deg)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.panel{border:4px solid #171717;background:white;position:relative;overflow:hidden;box-shadow:3px 3px 0 #171717}.panel.wide{grid-column:span 2}.art{display:block;width:100%;height:auto;aspect-ratio:1.55;object-fit:cover;background:#ccecff}.words{padding:9px 12px 12px;font-size:15px;font-weight:700;line-height:1.35}.words b{display:block;font:1000 19px Impact,"Arial Black",sans-serif;text-transform:uppercase;margin-bottom:3px}.bubble{position:relative;background:white;border:3px solid #171717;border-radius:28px;padding:10px 14px;margin:8px 4px 12px;font-weight:900;font-size:clamp(14px,2vw,18px);box-shadow:3px 3px 0 #171717}.bubble:after{content:"";position:absolute;bottom:-13px;left:25px;width:18px;height:18px;background:white;border-right:3px solid #171717;border-bottom:3px solid #171717;transform:rotate(35deg)}.sfx{position:absolute;top:9px;right:10px;color:#e52d2d;font:1000 32px Impact,sans-serif;-webkit-text-stroke:1px #171717;text-shadow:2px 2px #ffdf36;transform:rotate(9deg)}.caption{padding:7px 11px;background:#ffdf36;border-top:3px solid #171717;font:1000 12px Arial,sans-serif;letter-spacing:.5px}.narration{margin:13px auto 17px;max-width:690px;text-align:center;font-weight:900;font-size:16px;background:#fff2b6;border:3px solid #171717;padding:10px 14px;transform:rotate(-.5deg)}.next{display:flex;justify-content:space-between;margin-top:22px;font-weight:1000}.next a{color:#172b36}.last{text-align:center;background:#fff0b8}.last h2{font:1000 58px Impact,sans-serif;color:#d52e2e;text-shadow:3px 3px #ffdf36}.last .grid{text-align:left}.smallnote{font-size:12px;font-weight:700;opacity:.8}
-svg text{font-family:Arial,sans-serif;font-weight:1000}.outline{stroke:#171717;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.skin{fill:#ffd0a6}.coat{fill:#d83b36}.blue{fill:#277eb5}.hair{fill:#503329}.snow{fill:#fff}.ground{fill:#eaf8ff}.window{fill:#bcecff}.warm{fill:#ffcf4b}
-@media(max-width:620px){.comic{margin:10px auto 30px}.sheet{padding:14px 12px 30px;border-width:5px;min-height:900px;margin-bottom:20px;box-shadow:5px 5px #172b36}.grid{gap:8px}.words{padding:7px;font-size:13px}.words b{font-size:16px}.mast h2{font-size:28px}.cover{padding:25px 14px}.panel{border-width:3px}.bubble{border-width:2px}.sfx{font-size:25px}}
-@page{size:A4;margin:0}@media print{body{background:white}.bar{display:none}.comic{width:auto;margin:0}.sheet{width:210mm;height:297mm;min-height:297mm;margin:0;border:0;box-shadow:none;padding:13mm;break-after:page}.cover{height:297mm}.next{display:none}}
+:root{--ink:#202a32;--muted:#687783;--paper:#f7f5ef;--snow:#e9f0f2;--night:#172832;--rust:#a94e3d;--gold:#c49b58;--line:#cbd2d2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dce3e4;color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+.bar{position:sticky;top:0;z-index:10;background:rgba(23,40,50,.97);color:#f6f4ee;padding:13px max(18px,calc((100vw - 1060px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px;font:600 11px/1.2 Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;box-shadow:0 2px 14px #17283225}
+.bar a,.bar button{background:transparent;color:#f6f4ee;border:1px solid #8e9ba0;padding:9px 13px;text-decoration:none;font:600 10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:.2s}
+.bar a:hover,.bar button:hover{background:#f6f4ee;color:var(--night)}
+.comic{width:min(920px,calc(100% - 32px));margin:34px auto 70px}
+.sheet{background:var(--paper);border:1px solid #c9ceca;box-shadow:0 18px 48px #24353d20;margin:0 0 34px;padding:34px 38px 42px;min-height:920px;position:relative;break-after:page}
+.sheet:after{content:attr(data-no);position:absolute;right:26px;bottom:18px;color:#8b9698;font:11px Arial,sans-serif;letter-spacing:2px}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;border-bottom:1px solid #aeb8b7;padding-bottom:15px;margin-bottom:22px}
+.mast small{display:block;font:700 10px Arial,sans-serif;letter-spacing:2.5px;color:var(--rust);margin-bottom:8px}
+.mast h2{margin:0;font:500 clamp(27px,4.5vw,42px)/1.04 Georgia,serif;letter-spacing:-1.1px;color:var(--night)}
+.mast .chapter{background:transparent;border:1px solid #b9a47e;color:#816b49;padding:7px 10px;font:600 10px Arial,sans-serif;letter-spacing:1px;white-space:nowrap;transform:none}
+.cover{min-height:920px;background:linear-gradient(145deg,#172832 0%,#263d48 58%,#536b72 100%);color:#f7f5ef;overflow:hidden;text-align:center;padding:56px 44px 42px;position:relative}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#dce8e622,transparent 58%),linear-gradient(115deg,transparent 48%,#ffffff08 48.2%,transparent 49%);pointer-events:none}
+.cover h1{position:relative;font:500 clamp(48px,9vw,88px)/.86 Georgia,serif;color:#f5f1e8;letter-spacing:-3px;text-shadow:0 5px 25px #0005;margin:28px 0 20px;transform:none;-webkit-text-stroke:0}
+.cover .strap{display:block;max-width:620px;margin:0 auto;background:transparent;border:0;border-top:1px solid #aebfc0;border-bottom:1px solid #aebfc0;border-radius:0;padding:15px 8px;color:#e4e9e5;font:500 clamp(12px,2.2vw,17px)/1.5 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;box-shadow:none}
+.coverart{position:relative;display:block;width:100%;max-width:680px;margin:30px auto 24px;background:#dce9ec;border:1px solid #aab9bc;box-shadow:0 16px 35px #07141b66}
+.cover .burst{position:relative;display:inline-block;background:transparent;border:1px solid #b99a65;color:#e7d5b3;padding:10px 16px;font:600 10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;transform:none}
+.cover .smallnote{position:relative;color:#d0d9d8;font:italic 15px Georgia,serif;margin-top:24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{border:1px solid #cbd1ce;background:#fffefa;position:relative;overflow:hidden;box-shadow:0 5px 16px #26353b0c}
+.panel.wide{grid-column:span 2}
+.art{display:block;width:100%;height:auto;aspect-ratio:1.55;object-fit:cover;background:#dce9ec;border-bottom:1px solid #cbd1ce}
+.words{padding:13px 15px 16px;font:15px/1.5 Georgia,serif;color:#34414a;font-weight:400}
+.words b{display:block;font:600 16px/1.25 Arial,sans-serif;letter-spacing:.15px;color:var(--night);text-transform:none;margin-bottom:6px}
+.bubble{position:relative;background:#f0eee7;border:1px solid #c8c8bd;border-radius:3px;padding:14px 18px;margin:15px 4px 17px;font:italic 16px/1.45 Georgia,serif;color:#27343a;box-shadow:none}
+.bubble:after{content:"";position:absolute;bottom:-8px;left:28px;width:14px;height:14px;background:#f0eee7;border-right:1px solid #c8c8bd;border-bottom:1px solid #c8c8bd;transform:rotate(45deg)}
+.sfx{position:absolute;top:12px;right:14px;color:#f6f0e5;font:italic 600 25px Georgia,serif;-webkit-text-stroke:0;text-shadow:0 2px 5px #172832;transform:rotate(-5deg)}
+.caption{padding:9px 13px;background:#e9e5d9;border-top:1px solid #cbd1ce;color:#66737a;font:600 9px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.narration{margin:20px auto 22px;max-width:690px;text-align:center;font:italic 16px/1.5 Georgia,serif;color:#4d5b61;background:transparent;border-top:1px solid #c4cbc7;border-bottom:1px solid #c4cbc7;padding:14px 18px;transform:none}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:28px;padding-top:14px;border-top:1px solid #d5dad6;font:600 10px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.next a{color:#536b72;text-decoration:none}
+.next a:hover{color:var(--rust)}
+.last{text-align:center;background:#f3f0e7}
+.last h2{font:500 48px Georgia,serif;color:var(--rust);text-shadow:none}
+.last .grid{text-align:left}
+.smallnote{font-size:12px;line-height:1.5;color:#687783}
+svg text{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.3px}
+.outline{stroke:#26343b;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.skin{fill:#e9c5a6}.coat{fill:#a94e3d}.blue{fill:#526f83}.hair{fill:#493b35}.snow{fill:#fff}.ground{fill:#e9f0f2}.window{fill:#a9c5cf}.warm{fill:#c49b58}
+@media(max-width:620px){
+.bar{padding:11px 12px;font-size:9px;letter-spacing:1px}.bar a,.bar button{padding:8px 9px;font-size:9px}
+.comic{width:calc(100% - 18px);margin:12px auto 30px}
+.sheet{padding:20px 15px 34px;min-height:0;margin-bottom:18px;box-shadow:0 8px 24px #24353d18}
+.sheet:after{right:14px;bottom:12px}
+.grid{gap:9px}
+.words{padding:9px;font-size:13px;line-height:1.4}.words b{font-size:13px}
+.mast{align-items:flex-start;margin-bottom:14px}.mast h2{font-size:27px}.mast small{font-size:9px}.mast .chapter{font-size:8px;padding:6px}
+.cover{padding:35px 18px;min-height:780px}.cover h1{font-size:clamp(43px,12vw,68px);letter-spacing:-2px}.cover .strap{font-size:11px;letter-spacing:1.2px}
+.panel{min-width:0}.bubble{font-size:14px;padding:11px 13px}.narration{font-size:14px;padding:11px}
+.last h2{font-size:38px}
+}
+@page{size:A4;margin:0}
+@media print{body{background:white}.bar{display:none}.comic{width:auto;margin:0}.sheet{width:210mm;height:297mm;min-height:297mm;margin:0;border:0;box-shadow:none;padding:13mm;break-after:page}.cover{height:297mm}.next{display:none}}
 </style></head><body>
 <div class="bar"><span>❄ OPERATIE KERSTCHAOS · DE STRIP</span><span><a href="#cover">Cover</a> <button onclick="window.print()">Print / PDF</button></span></div>
 <main class="comic">
