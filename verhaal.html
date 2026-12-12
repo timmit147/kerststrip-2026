@@ -1,41 +1,185 @@
 <!doctype html>
 <html lang="nl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17251f">
-  <title>Werkdocument — Kerstvideo 2026</title>
-  <style>
-    :root { --ink:#26332d; --muted:#788078; --paper:#fffefa; --green:#294638; --red:#9c5147; --gold:#b69a62; }
-    * { box-sizing:border-box; }
-    body { margin:0; padding:38px 18px 70px; background:#e9e9e5; color:var(--ink); font-family:Georgia,"Times New Roman",serif; line-height:1.75; }
-    .toolbar { width:min(820px,100%); margin:0 auto 18px; display:flex; justify-content:space-between; align-items:center; gap:12px; color:#48534b; font:13px/1.4 Arial,sans-serif; }
-    .toolbar button { border:0; border-radius:4px; padding:11px 16px; background:var(--green); color:white; font-weight:600; cursor:pointer; }
-    .page { position:relative; width:min(820px,100%); min-height:1120px; margin:0 auto; padding:88px 90px 78px; background:var(--paper); box-shadow:0 5px 25px #20282018; overflow:hidden; }
-    .cover { min-height:1120px; display:flex; flex-direction:column; justify-content:center; text-align:center; background:radial-gradient(ellipse at 50% 20%,#edf1e9 0,transparent 48%),var(--paper); }
-    .eyebrow { color:var(--red); font:700 11px/1.4 Arial,sans-serif; letter-spacing:.24em; text-transform:uppercase; }
-    h1 { margin:24px 0 12px; color:var(--green); font-size:clamp(42px,7vw,66px); font-weight:400; line-height:1.08; }
-    .subtitle { margin:0; color:#68746a; font-size:19px; font-style:italic; }
-    .ornament { margin:38px auto; color:var(--gold); font-size:26px; letter-spacing:.45em; }
-    .cover-note { margin-top:85px; color:var(--muted); font:11px Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; }
-    @media(max-width:650px) { body{padding:12px 0 35px;} .toolbar{padding:0 14px;} .page{min-height:900px;padding:72px 28px 70px;} .cover{min-height:900px;} }
-    @page { size:A4; margin:0; }
-    @media print { body{padding:0;background:white;} .toolbar{display:none;} .page{width:210mm;min-height:297mm;height:297mm;margin:0;padding:23mm 24mm 22mm;box-shadow:none;} .cover{padding:23mm 24mm 22mm;} }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#18352c">
+<title>Operatie Kerstchaos — Kerstverhaal 2026</title>
+<style>
+:root{--ink:#20352d;--green:#204b3b;--red:#a7463f;--gold:#d5ad59;--paper:#fffdf7;--snow:#eaf3f4;--muted:#6d7b75}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dfe8e4;color:var(--ink);font:17px/1.65 Georgia,serif}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(16px,calc((100% - 900px)/2));background:#18352cf2;color:white;font:13px Arial,sans-serif}
+.toolbar a,.toolbar button{color:white;background:#ffffff1c;border:1px solid #ffffff55;border-radius:20px;padding:9px 14px;text-decoration:none;cursor:pointer}
+.book{width:min(900px,100%);margin:28px auto 70px}
+.page{position:relative;min-height:1050px;margin:0 0 28px;padding:65px 72px 58px;background:var(--paper);box-shadow:0 8px 28px #14271c20;overflow:hidden;scroll-margin-top:70px;break-after:page}
+.page:after{content:attr(data-page);position:absolute;right:30px;bottom:22px;color:#9aa59e;font:12px Arial,sans-serif}
+.cover{display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:1050px;color:white;background:linear-gradient(180deg,#193c39 0%,#315f58 48%,#e6f0ed 100%);isolation:isolate}
+.cover:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 20% 20%,#ffffff70 0 2px,transparent 3px),radial-gradient(circle at 80% 34%,#ffffff90 0 2px,transparent 3px),radial-gradient(circle at 60% 12%,#ffffff80 0 2px,transparent 3px),linear-gradient(165deg,transparent 58%,#f8fbf8 58% 100%)}
+.cover .kicker{color:#ffe6a4}
+.cover h1{max-width:700px;margin:20px auto;font:900 clamp(48px,9vw,88px)/.95 Arial,sans-serif;letter-spacing:-.06em;text-shadow:0 5px 0 #17352b}
+.cover .subtitle{max-width:560px;margin:12px auto;font-size:22px}
+.cover .hero{margin:28px auto 18px;font-size:clamp(75px,15vw,150px);filter:drop-shadow(0 10px 5px #18352c55)}
+.cover .tag{display:inline-block;margin:24px auto 0;padding:10px 20px;border:1px solid #ffe6a4;border-radius:30px;color:#ffe6a4;font:700 12px Arial,sans-serif;letter-spacing:.16em}
+.kicker{color:var(--red);font:700 11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+h2{margin:12px 0 8px;color:var(--green);font:800 clamp(32px,5vw,48px)/1.05 Arial,sans-serif;letter-spacing:-.04em}
+.lead{max-width:650px;color:#596b62;font-size:20px}
+.scene{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0}
+.panel{min-height:185px;padding:20px;border:3px solid var(--ink);border-radius:8px;background:#f4f7f1;box-shadow:5px 5px 0 #20352d18}
+.panel:nth-child(2){background:#e8f2f4}.panel:nth-child(3){background:#fff0df}.panel:nth-child(4){background:#edf1e8}
+.panel .art{display:block;margin-bottom:12px;font-size:54px;line-height:1.2;text-align:center}
+.panel p{margin:8px 0}
+.caption{display:block;margin-top:12px;color:#62736b;font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.dialogue{position:relative;margin:18px 0;padding:16px 20px;border:2px solid var(--ink);border-radius:18px;background:white;font-size:18px}
+.dialogue:before{content:"";position:absolute;left:28px;bottom:-13px;width:20px;height:20px;background:white;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:skewY(-35deg)}
+.dialogue strong{color:var(--red);font:700 11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.chat{max-width:560px;margin:22px auto;padding:18px;border:8px solid #263b35;border-radius:28px;background:#e6eee8}
+.msg{width:85%;margin:12px 0;padding:12px 15px;border-radius:16px;background:white;font:15px/1.45 Arial,sans-serif}
+.msg.right{margin-left:auto;background:#c9edc9}
+.msg small{display:block;margin-bottom:5px;color:#65756c;font-size:10px;font-weight:bold}
+.callout{margin:26px 0;padding:20px 24px;border-left:5px solid var(--gold);background:#f8f2e3;font-size:18px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px;font:700 13px Arial,sans-serif}
+.nav a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold);padding:8px 0}
+.end{text-align:center;background:linear-gradient(#fffdf7,#edf5ef)}
+.end .big{font-size:90px}
+@media(max-width:650px){body{font-size:16px}.book{margin:10px auto 35px}.page{min-height:900px;padding:48px 25px 55px;margin-bottom:12px}.cover{min-height:900px}.scene{grid-template-columns:1fr}.panel{min-height:140px}.toolbar{font-size:11px}.toolbar a,.toolbar button{padding:8px 10px}}
+@page{size:A4;margin:0}
+@media print{body{background:white}.toolbar{display:none}.book{width:auto;margin:0}.page{width:210mm;min-height:297mm;height:297mm;margin:0;padding:18mm 19mm;box-shadow:none;break-after:page}.cover{height:297mm}.nav{display:none}}
+</style>
 </head>
 <body>
-  <div class="toolbar">
-    <span>Werkdocument · Kerstvideo 2026</span>
-    <button onclick="window.print()">Printen / opslaan als PDF</button>
-  </div>
-  <main>
-    <section class="page cover">
-      <div class="eyebrow">Een kerstverhaal · 2026</div>
-      <h1>Werkdocument</h1>
-      <p class="subtitle">Een reis naar huis, precies op tijd voor kerst</p>
-      <div class="ornament">✳ ❄ ✳</div>
-      <p class="cover-note">Kerstvideo 2026</p>
-    </section>
-  </main>
+<div class="toolbar"><span>❄ OPERATIE KERSTCHAOS · Werkdocument</span><span><a href="#overzicht">Inhoud</a> <button onclick="window.print()">Opslaan als PDF</button></span></div>
+<main class="book">
+<section class="page cover" id="cover" data-page="01">
+<div class="kicker">Een interactieve kerststrip · 2026</div>
+<h1>OPERATIE<br>KERSTCHAOS</h1>
+<p class="subtitle">Heel Nederland ligt onder de sneeuw. Iedereen moet naar Houten. En niets gaat volgens plan.</p>
+<div class="hero">✈️ ❄️ 🛷</div>
+<div class="tag">EEN FAMILIE · DRIE AVONTUREN · ÉÉN KERSTDINER</div>
+<p style="margin-top:70px;font:12px Arial,sans-serif;letter-spacing:.18em">SCROLL OMLAAG EN BEGIN HET VERHAAL</p>
+</section>
+
+<section class="page" id="overzicht" data-page="02">
+<div class="kicker">De aanleiding</div><h2>Het begint met één sneeuwvlok...</h2>
+<p class="lead">Het is bijna kerst. Iedereen heeft plannen om naar Houten te komen. Maar niemand heeft rekening gehouden met wat er die nacht gebeurt.</p>
+<div class="scene">
+<div class="panel"><span class="art">🌨️</span><strong>De sneeuwstorm</strong><p>Een enorme sneeuwstorm trekt over Nederland. Wegen verdwijnen, treinen vallen uit en het vliegverkeer raakt in de war.</p></div>
+<div class="panel"><span class="art">🏡</span><strong>De bestemming</strong><p>Iedereen heeft hetzelfde doel: op tijd in Houten zijn voor het kerstdiner.</p></div>
+<div class="panel"><span class="art">📱</span><strong>De groepsapp</strong><p>De familie-app ontploft. Iedereen stuurt updates, noodkreten en ongevraagde oplossingen.</p></div>
+<div class="panel"><span class="art">🎄</span><strong>De missie</strong><p>Wat er ook gebeurt: kerst gaat door. Toch?</p></div>
+</div>
+<div class="dialogue"><strong>Nieuwslezer</strong><br>“We adviseren iedereen om binnen te blijven. Er is uitzonderlijk veel sneeuw op komst.”</div>
+<div class="callout">Maar dat bericht komt net iets te laat. De familie is al onderweg...</div>
+<div class="nav"><a href="#cover">← Voorpagina</a><a href="#tom">Tom: de landing →</a></div>
+</section>
+
+<section class="page" id="tom" data-page="03">
+<div class="kicker">Avontuur 1 · Tom</div><h2>Een ijskoude landing</h2>
+<p class="lead">Tom landt met het vliegtuig in Nederland. Vanuit de lucht ziet alles er prachtig wit uit. Maar zodra hij uitstapt, merkt hij dat dit geen gewone winterdag is.</p>
+<div class="scene">
+<div class="panel"><span class="art">✈️</span><strong>Welkom in Nederland</strong><p>Het vliegtuig landt tussen de sneeuwvlokken. De landingsbaan lijkt meer op een skipiste.</p></div>
+<div class="panel"><span class="art">🧳</span><strong>Waar is mijn koffer?</strong><p>Tom wacht bij de bagageband. Er komt van alles voorbij, behalve zijn eigen koffer.</p></div>
+<div class="panel"><span class="art">🥶</span><strong>Even wennen</strong><p>Na de warmte of de reis is de Nederlandse kou een flinke verrassing.</p></div>
+<div class="panel"><span class="art">🚆</span><strong>Op naar Houten</strong><p>Tom zoekt uit hoe hij verder kan reizen. Alleen rijden de treinen nauwelijks...</p></div>
+</div>
+<div class="dialogue"><strong>Tom</strong><br>“Ik ben nog geen tien minuten in Nederland en ik heb nu al een expeditie nodig om thuis te komen.”</div>
+<div class="callout">Tom stuurt een bericht in de familie-app: “Ik ben geland. Hoe kom ik in vredesnaam in Houten?”</div>
+<div class="nav"><a href="#overzicht">← Vorige</a><a href="#trein">De treinrit →</a></div>
+</section>
+
+<section class="page" id="trein" data-page="04">
+<div class="kicker">Avontuur 2 · Jij en Onno</div><h2>De slapende reiziger</h2>
+<p class="lead">Jij bent onderweg richting Amersfoort. In de trein kom je Onno tegen. Hij heeft een lange reis achter de rug en is diep in slaap gevallen.</p>
+<div class="scene">
+<div class="panel"><span class="art">🚆</span><strong>Een rustige treinrit?</strong><p>Buiten vliegen de besneeuwde weilanden voorbij. Binnen is het opvallend stil.</p></div>
+<div class="panel"><span class="art">😴</span><strong>Onno slaapt</strong><p>Onno zit onderuitgezakt te slapen. Hij merkt niet dat de trein vertraging heeft.</p></div>
+<div class="panel"><span class="art">😳</span><strong>Wakker worden!</strong><p>Je spreekt hem aan. Hij schrikt zo erg wakker dat bijna zijn spullen op de grond vallen.</p></div>
+<div class="panel"><span class="art">🗺️</span><strong>Waar zijn we?</strong><p>De reis loopt anders dan gepland. Jullie moeten uitzoeken hoe jullie via Utrecht verder komen.</p></div>
+</div>
+<div class="dialogue"><strong>Jij</strong><br>“Hé Onno, hoe gaat het?”</div>
+<div class="dialogue"><strong>Onno</strong><br>“AAAAH! Hè? Wat? Zijn we er al?!”</div>
+<div class="callout">Dan komt het bericht binnen: Koen heeft hulp nodig. Hij komt niet naar het station. Jullie moeten hem ophalen.</div>
+<div class="nav"><a href="#tom">← Vorige</a><a href="#koen">Operatie Raketslee →</a></div>
+</section>
+
+<section class="page" id="koen" data-page="05">
+<div class="kicker">Avontuur 3 · Koen</div><h2>Operatie Raketslee</h2>
+<p class="lead">Koen dacht dat hij gewoon op de fiets naar het station kon. Dat plan houdt ongeveer twaalf seconden stand.</p>
+<div class="scene">
+<div class="panel"><span class="art">🚲</span><strong>De fietstocht</strong><p>Koen stapt op zijn fiets. Na een paar meter zit het voorwiel muurvast in een enorme sneeuwhoop.</p></div>
+<div class="panel"><span class="art">🌨️</span><strong>Geen beweging</strong><p>Hij probeert te duwen, te trekken en opnieuw te fietsen. Niets helpt.</p></div>
+<div class="panel"><span class="art">🛷</span><strong>Een briljant idee</strong><p>Er staat nog een oude slee. Jullie besluiten die om te bouwen tot een superslee.</p></div>
+<div class="panel"><span class="art">🚀</span><strong>Veel te veel vermogen</strong><p>Er komen raketten op. De slee start met een enorme knal en schiet ervandoor.</p></div>
+</div>
+<div class="dialogue"><strong>Koen</strong><br>“Ik zei dat ik een lift nodig had. Niet dat jullie een ruimteschip moesten bouwen!”</div>
+<div class="callout">Jullie halen Koen op. Alleen is er één probleem: de remmen van de raketslee zijn nog niet getest...</div>
+<div class="nav"><a href="#trein">← Vorige</a><a href="#karin-frank">Karin en Frank →</a></div>
+</section>
+
+<section class="page" id="karin-frank" data-page="06">
+<div class="kicker">Avontuur 4 · Karin en Frank</div><h2>Vast in de sneeuw</h2>
+<p class="lead">Terwijl jullie met de raketslee onderweg zijn, proberen Karin en Frank met de auto Houten te bereiken. De navigatie zegt dat ze bijna thuis zijn. De werkelijkheid denkt daar anders over.</p>
+<div class="scene">
+<div class="panel"><span class="art">🚗</span><strong>De grote tocht</strong><p>Karin en Frank rijden voorzichtig door het winterlandschap. De sneeuw wordt steeds hoger.</p></div>
+<div class="panel"><span class="art">🛞</span><strong>Geen grip</strong><p>De wielen draaien, de auto beweegt niet. Ze zitten muurvast.</p></div>
+<div class="panel"><span class="art">📍</span><strong>Volgens de navigatie...</strong><p>“U bent gearriveerd.” Maar buiten is alleen een witte sneeuwvlakte te zien.</p></div>
+<div class="panel"><span class="art">🧤</span><strong>Plan B</strong><p>Ze moeten iets verzinnen om verder te komen. Misschien kunnen ze hulp krijgen van de rest.</p></div>
+</div>
+<div class="dialogue"><strong>Frank</strong><br>“Volgens mij staan we hier al twintig minuten.”</div>
+<div class="dialogue"><strong>Karin</strong><br>“Zet die navigatie uit. Die heeft duidelijk ook last van de sneeuw.”</div>
+<div class="nav"><a href="#koen">← Vorige</a><a href="#keuken">De keukenramp →</a></div>
+</section>
+
+<section class="page" id="keuken" data-page="07">
+<div class="kicker">Avontuur 5 · Thuis in Houten</div><h2>Het kerstdiner loopt uit de hand</h2>
+<p class="lead">Thuis probeert mama ondertussen alles klaar te zetten voor het kerstdiner. Ze heeft de tafel mooi gedekt en het eten voorbereid. Tenminste, dat was het plan.</p>
+<div class="scene">
+<div class="panel"><span class="art">🥕</span><strong>De voorbereiding</strong><p>Er wordt gesneden, geroerd, gebakken en geproefd. De keuken verandert langzaam in een slagveld.</p></div>
+<div class="panel"><span class="art">🔥</span><strong>Oeps...</strong><p>Er gaat iets mis met de oven. Er komt rook uit de keuken en de timer blijft maar piepen.</p></div>
+<div class="panel"><span class="art">🍲</span><strong>Een nieuw recept</strong><p>Een ingrediënt ontbreekt. Mama probeert creatief te improviseren.</p></div>
+<div class="panel"><span class="art">🍽️</span><strong>De klok tikt</strong><p>Het eten moet klaar zijn, maar bijna niemand is al aangekomen.</p></div>
+</div>
+<div class="dialogue"><strong>Mama</strong><br>“Ik wilde gewoon een gezellig kerstdiner. Waarom is dit een logistieke operatie geworden?”</div>
+<div class="callout">Dan gaat de telefoon. Het is Karim en Eva. Zij volgen de chaos vanuit Thailand...</div>
+<div class="nav"><a href="#karin-frank">← Vorige</a><a href="#thailand">Thailand aan de lijn →</a></div>
+</section>
+
+<section class="page" id="thailand" data-page="08">
+<div class="kicker">Avontuur 6 · Karim en Eva</div><h2>Kerst in de tropen</h2>
+<p class="lead">Terwijl Nederland bevriest, zitten Karim en Eva in Thailand. Zon, palmbomen en een aangename temperatuur. Tot hun telefoons beginnen te trillen.</p>
+<div class="scene">
+<div class="panel"><span class="art">🌴</span><strong>Heerlijk rustig</strong><p>Karim en Eva zitten ontspannen in de tropische warmte. Ze hebben geen idee wat er thuis gebeurt.</p></div>
+<div class="panel"><span class="art">📱</span><strong>Berichtenregen</strong><p>De familie-app ontploft. Foto's van sneeuw, vastgelopen auto's en noodoproepen stromen binnen.</p></div>
+</div>
+<div class="chat">
+<div class="msg"><small>TOM</small>Ik ben geland. Maar Nederland is compleet wit?!</div>
+<div class="msg"><small>KOEN</small>Mijn fiets zit vast. Iemand help!</div>
+<div class="msg right"><small>KARIM</small>Jongens... hier is het 30 graden. Wat gebeurt er bij jullie?</div>
+<div class="msg"><small>JIJ</small>Geen tijd om uit te leggen. Operatie Kerstchaos is begonnen.</div>
+<div class="msg right"><small>EVA</small>Moeten we iets regelen? 😂</div>
+</div>
+<div class="dialogue"><strong>Karim</strong><br>“Ik dacht dat we dit jaar een rustige kerst zouden hebben.”</div>
+<div class="dialogue"><strong>Eva</strong><br>“Met deze familie? Echt niet.”</div>
+<div class="callout">Karim en Eva kunnen er niet fysiek bij zijn, maar blijven via videobellen op de hoogte. Ze worden het officiële crisiscentrum vanuit Thailand.</div>
+<div class="nav"><a href="#keuken">← Vorige</a><a href="#finale">De grote finale →</a></div>
+</section>
+
+<section class="page end" id="finale" data-page="09">
+<div class="kicker">De ontknoping · Houten</div><h2>Iedereen thuis. Eindelijk.</h2>
+<div class="big">🎄🍽️</div>
+<p class="lead" style="margin:15px auto">Na een dag vol sneeuwstormen, vertragingen, een raketslee en een keukenramp komt iedereen uiteindelijk samen in Houten.</p>
+<div class="scene">
+<div class="panel"><span class="art">🛷</span><strong>De reddingsactie</strong><p>Koen is opgehaald. De raketslee staat gelukkig stil. De meesten hebben het overleefd.</p></div>
+<div class="panel"><span class="art">🚗</span><strong>De laatste aankomst</strong><p>Karin en Frank komen aan. Hun auto ziet eruit als een rijdende sneeuwpop.</p></div>
+<div class="panel"><span class="art">🍲</span><strong>Het diner</strong><p>Het eten is misschien niet helemaal geworden zoals gepland, maar iedereen schuift aan.</p></div>
+<div class="panel"><span class="art">📲</span><strong>Een laatste groet</strong><p>Op het scherm verschijnen Karim en Eva vanuit Thailand. Ook zij proosten op afstand mee.</p></div>
+</div>
+<div class="dialogue"><strong>Onno</strong><br>“Volgend jaar doen we gewoon een barbecue in juli.”</div>
+<div class="dialogue"><strong>Iedereen</strong><br>“AFGESPROKEN!”</div>
+<p style="margin-top:55px;color:var(--red);font:700 13px Arial,sans-serif;letter-spacing:.18em">EINDE — FIJNE KERST! ❄</p>
+<div class="nav"><a href="#thailand">← Vorige</a><a href="#cover">Terug naar de cover ↑</a></div>
+</section>
+</main>
 </body>
 </html>
